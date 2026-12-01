@@ -68,6 +68,7 @@ jobs:
             name: helloworld-${{ env.DEPLOY_ENV }}
             path: ./artifact
          - name: Simulation du déploiement
-           run: echo "Déploiement de helloworld vers l''environnement $DEPLOY_ENV"
-                 ls -l ./artifact
+           run: | 
+                echo "Déploiement de helloworld vers l'environnement $DEPLOY_ENV"
+                ls -l ./artifact
            
